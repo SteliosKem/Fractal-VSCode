@@ -1,0 +1,25 @@
+{
+  "name": "fractal-language",
+  "displayName": "Fractal Language",
+  "description": "Visual Studio Code support for the Fractal Programming Language",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "fractal",
+      "aliases": ["Fractal", "fractal"],
+      "extensions": [".frc"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "fractal",
+      "scopeName": "source.fractal",
+      "path": "./syntaxes/fractal.tmLanguage.json"
+    }]
+  }
+}
